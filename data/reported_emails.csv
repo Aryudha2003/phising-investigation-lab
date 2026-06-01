@@ -1,0 +1,6 @@
+case_id,reported_time,recipient,sender_display,sender_email,subject,attachment,url,user_action,initial_verdict
+PHISH-001,2026-05-31 09:14,finance.user@company.local,Payment Security Team,billing-security@example-payments.com,Invoice payment verification required,invoice_update.docm,hxxps://secure-payment-review[.]com/verify,reported_no_click,suspicious
+PHISH-002,2026-05-31 10:42,hr.user@company.local,HR Portal,no-reply@company-hr.local,Updated leave policy,,hxxps://hr.company.local/policy,opened_only,benign
+PHISH-003,2026-05-31 11:08,it.support@company.local,Microsoft 365 Security,security-alert@microsoft-support365.com,Mailbox storage limit exceeded,,hxxps://m365-storage-check[.]com/login,clicked_link,suspicious
+PHISH-004,2026-05-31 13:27,admin@company.local,GitHub Security,noreply@github.com,New sign-in from Chrome on Windows,,hxxps://github.com/settings/security-log,opened_only,likely_benign
+PHISH-005,2026-05-31 15:11,sales.user@company.local,DHL Express,tracking@dhl-delivery-update.com,Package delivery failed,shipping_label.zip,hxxps://delivery-reschedule[.]site/track,downloaded_attachment,malicious

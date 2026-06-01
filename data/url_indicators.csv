@@ -1,0 +1,6 @@
+indicator,domain_age_days,reputation,uses_https,brand_impersonation,notes
+hxxps://secure-payment-review[.]com/verify,3,unknown,yes,payment_service,Newly observed domain with payment verification lure
+hxxps://hr.company.local/policy,2100,known_internal,yes,none,Internal HR portal
+hxxps://m365-storage-check[.]com/login,7,suspicious,yes,microsoft_365,Credential harvest pattern
+hxxps://github.com/settings/security-log,6000,known_good,yes,github,Legitimate security notification destination
+hxxps://delivery-reschedule[.]site/track,2,malicious,yes,dhl,Delivery lure with zip attachment
